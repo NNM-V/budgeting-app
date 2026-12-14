@@ -14,7 +14,7 @@ GUI budgeting application with python and Qt.
 - ScreenShots
 - Environment
 - Directory
-- How to Build
+- Installation
 - How to Use
 
 ## About the Project
