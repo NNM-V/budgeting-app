@@ -3,6 +3,7 @@
 <!-- Shields -->
 <p style="display: inline">
 	<img alt="Static Badge" src="https://img.shields.io/badge/python-blue">
+	<img alt="Static Badge" src="https://img.shields.io/badge/qt-green">
 </p>
 
 # Budgeting Application
@@ -42,19 +43,20 @@ PySide6    6.12.0
 ├── aggregate.py
 ├── database.db
 ├── database.py
+├── docs
+│   ├── README.md
+│   └── requirements.txt
 ├── input_subwin.py
 ├── input_tab_widget.py
 ├── main.py
 ├── my_proxystyle.py
 ├── piechart.py
-├── README.md
-├── requirements.txt
 ├── summary_subwin.py
 ├── summary_tab_widget.py
 ├── tab_widget.py
 ```
 
-## Installation (Linux/Mac)
+## Installation
 1.Install Python.
 
 2.Clone the repository to your local environment.
@@ -64,12 +66,12 @@ git clone https://github.com/NNM-V/BudgetingApp.git
 
 3.Move to the project directory in the terminal.
 
-5.pip install required library with command below:
+4.pip install required library with command below:
 ```bash
-pip install -r requirements.txt
+pip install -r docs/requirements.txt
 ```
 
-6.Run program with command below:
+5.Run program with command below:
 ```bash
 python3 main.py  
 ```
